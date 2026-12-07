@@ -78,7 +78,7 @@
 1. **Скачайте репозиторий с бэкапами и настройте Git:**
    ```bash
    cd ~
-   git clone https://github.com
+   git clone https://github.com/Kedrovaya-shishka/backups
    cd ~/backups
    git config user.name "Kedrovaya-shishka"
    git config user.email "ваша_почта@example.com"
