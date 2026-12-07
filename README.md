@@ -119,9 +119,11 @@
    ```bash
    docker start portainer postgres-server postgres-pgadmin
    ```
-[postgres_pgadmin_windows_guide (1).pdf](https://github.com/user-attachments/files/35981115/postgres_pgadmin_windows_guide.1.pdf)
 
 ---
 
 ## Безопасность
 Архивы содержат конфиденциальные данные, пароли и ключи доступа. Рекомендуется держать репозиторий в статусе **Private** (приватный).
+
+
+[postgres_pgadmin_windows_guide (1).pdf](https://github.com/user-attachments/files/35981115/postgres_pgadmin_windows_guide.1.pdf)
